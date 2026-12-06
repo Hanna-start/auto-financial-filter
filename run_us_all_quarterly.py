@@ -14,9 +14,10 @@ run_us_quarterly.py의 검증된 엔진(EDGAR 재무·TTM·YoY·필터·렌더)�
 사용: py run_us_all_quarterly.py
 """
 from run_us_quarterly import main
+from engine import DATA_DIR
 
-US_INDEX = "D:/Agent_Project/dart-audit-extractor/data/us_index.json"
-US_LIQUID = "D:/Agent_Project/dart-audit-extractor/data/us_liquid_index.json"
+US_INDEX = f"{DATA_DIR}/us_index.json"
+US_LIQUID = f"{DATA_DIR}/us_liquid_index.json"
 
 if __name__ == "__main__":
     main(index_paths=[US_INDEX, US_LIQUID],

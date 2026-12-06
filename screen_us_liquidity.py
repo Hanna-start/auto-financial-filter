@@ -21,7 +21,8 @@ from pathlib import Path
 if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
 
-DATA_DIR = Path("D:/Agent_Project/dart-audit-extractor/data")
+from engine import DATA_DIR as _DATA_DIR   # dart-audit-extractor/data (engine.py에서 결정)
+DATA_DIR = Path(_DATA_DIR)
 US_ALL = DATA_DIR / "us_all_index.json"
 US_LIQUID = DATA_DIR / "us_liquid_index.json"
 # 수집 전 선필터값. 일부러 최종 게이트(engine.US_CRITERIA.min_trading=$30M)보다 느슨하게 둔다

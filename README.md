@@ -60,11 +60,11 @@ legacy/                    옛 '연간' 프레임워크(미사용·보존)
 
 ## 다른 PC에서 돌리려면 (경로 전제)
 
-이 프로젝트는 **개인용**이며, 옆 프로젝트 `dart-audit-extractor`가 같은 디스크 위치(`D:/Agent_Project/...`)에 있다는 전제로 절대경로가 하드코딩돼 있습니다. 다른 환경에서 돌리려면 아래만 환경에 맞게 바꾸면 됩니다.
+이 프로젝트는 **개인용**이며, 재무 DB를 만드는 옆 프로젝트 `dart-audit-extractor`를 읽습니다.
+경로는 `engine.py`의 `DART_DIR` 한 곳에서 정합니다.
 
-- `engine.py` — `DB` (재무 DB = `dart-audit-extractor/screener.db`)
-- `app.py` — `DATA` (명단 json 폴더)
-- `run_*.py` · `screen_us_liquidity.py` — 각 `*_INDEX` / `DATA_DIR` (대상 명단 json 경로)
+- 기본: 두 저장소를 같은 폴더에 나란히 clone (`../dart-audit-extractor`)
+- 다른 위치: 환경변수 `DART_AUDIT_EXTRACTOR_DIR`에 그 폴더 경로를 지정
 
 `market_cache.db`는 이 폴더 기준 상대경로라 그대로 따라옵니다. 재무 DB(`screener.db`)는 읽기전용으로만 씁니다.
 

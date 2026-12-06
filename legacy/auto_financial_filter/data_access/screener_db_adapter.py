@@ -13,6 +13,7 @@ ScreenerDB adapter — 실제 상장사 재무 데이터 소스.
 """
 
 from typing import List, Dict, Any, Optional
+import os
 import sqlite3
 import logging
 from pathlib import Path
@@ -25,7 +26,7 @@ from ..config import FilterConfig
 logger = logging.getLogger(__name__)
 
 # 기본 DB 경로 (사용자 Windows 환경 기준). 테스트/타 환경에서는 db_path 인자로 덮어쓴다.
-DEFAULT_DB_PATH = "D:/Agent_Project/dart-audit-extractor/screener.db"
+DEFAULT_DB_PATH = str(Path(os.environ.get("DART_AUDIT_EXTRACTOR_DIR") or str(Path(__file__).resolve().parents[4] / "dart-audit-extractor")) / "screener.db")
 
 # DB의 (계정) 이름 → 우리 필터가 쓰는 키 매핑
 _ACCOUNT_MAP = {

@@ -18,9 +18,16 @@
   - screen     : 3단계(유동성·재무건전·품질성장) 통과 여부.
 """
 
+import os
 from dataclasses import dataclass
+from pathlib import Path
 
-DB = "D:/Agent_Project/dart-audit-extractor/screener.db"
+# 재무 DB를 만드는 옆 프로젝트(dart-audit-extractor) 위치.
+# 기본값은 이 저장소와 같은 폴더에 나란히 둔 dart-audit-extractor. 다르면 환경변수로 지정.
+DART_DIR = Path(os.environ.get("DART_AUDIT_EXTRACTOR_DIR")
+                or Path(__file__).resolve().parent.parent / "dart-audit-extractor")
+DATA_DIR = (DART_DIR / "data").as_posix()       # 대상 명단 json 폴더
+DB = (DART_DIR / "screener.db").as_posix()      # 재무 DB (읽기전용)
 
 # === 공통 기본 임계 (= 국내 엄격 기준) ===
 MAX_DEBT = 200.0                  # 부채비율 % (미만)

@@ -23,9 +23,9 @@ class DartAuditExtractorAdapter(DataSourceAdapter):
     to parse financial data directly from DART PDFs for unlisted companies.
     """
     
-    def __init__(self, config: FilterConfig, extractor_path: str = "D:/Agent_Project/dart-audit-extractor", api_key: Optional[str] = None):
+    def __init__(self, config: FilterConfig, extractor_path: Optional[str] = None, api_key: Optional[str] = None):
         super().__init__(config)
-        self.extractor_path = Path(extractor_path)
+        self.extractor_path = Path(extractor_path or os.environ.get("DART_AUDIT_EXTRACTOR_DIR") or str(Path(__file__).resolve().parents[4] / "dart-audit-extractor"))
         self.api_key = api_key or os.environ.get("DART_API_KEY")
         self.retry_count = 0
         

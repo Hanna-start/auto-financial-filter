@@ -21,12 +21,12 @@ from pathlib import Path
 
 # 공유 엔진 + 미국 기준 프로파일(US_CRITERIA). 기준 이원화는 engine.py / 기준_미국.md.
 from engine import (load_company, compute, add_valuation, screen, debt_ratio_display,
-                    MIN_OP_MARGIN, MAX_DEBT, MIN_GROWTH_YOY, DB, US_CRITERIA, TRADING_AVG_DAYS)
+                    MIN_OP_MARGIN, MAX_DEBT, MIN_GROWTH_YOY, DB, DATA_DIR, US_CRITERIA, TRADING_AVG_DAYS)
 
 if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
 
-US_INDEX = "D:/Agent_Project/dart-audit-extractor/data/us_index.json"
+US_INDEX = f"{DATA_DIR}/us_index.json"
 
 # 표시·이력창 별칭(단일 출처=engine.US_CRITERIA). 게이트는 screen(m, trading, US_CRITERIA).
 # 거래대금 $30M(≈400억원), 이력창 최근 20분기(=5년): EDGAR 17년+ 이력에서 '이익피크·원가율

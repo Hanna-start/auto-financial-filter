@@ -10,7 +10,7 @@
 
 사용:
   py run_listed_screener.py
-  py run_listed_screener.py --db "D:/Agent_Project/dart-audit-extractor/screener.db"
+  py run_listed_screener.py --db "../dart-audit-extractor/screener.db"
 """
 
 import sys

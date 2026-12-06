@@ -22,13 +22,13 @@ if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
 
 # 공유 엔진(적재·환산·지표·기준·게이트)은 engine.py 한 곳. 기준은 KR_CRITERIA 프로파일.
-from engine import (DB, MAX_DEBT, MIN_GROWTH_YOY, MIN_OP_MARGIN,
+from engine import (DB, DATA_DIR, MAX_DEBT, MIN_GROWTH_YOY, MIN_OP_MARGIN,
                     load_company, compute, add_valuation, screen, debt_ratio_display,
                     KR_CRITERIA, TRADING_AVG_DAYS)
 
 # 표시용 별칭(단일 출처=engine.KR_CRITERIA). 게이트는 screen(m, trading, KR_CRITERIA).
 MIN_TRADING_KRW = KR_CRITERIA.min_trading  # 거래대금 100억원
-KOSPI_INDEX = "D:/Agent_Project/dart-audit-extractor/data/kospi_index.json"
+KOSPI_INDEX = f"{DATA_DIR}/kospi_index.json"
 
 
 def fetch_krx_marcap(market, avg_days=TRADING_AVG_DAYS, max_back=None):

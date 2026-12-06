@@ -15,8 +15,9 @@
 사용: py run_kosdaq_quarterly.py
 """
 from run_kospi_quarterly import main
+from engine import DATA_DIR
 
-KOSDAQ_INDEX = "D:/Agent_Project/dart-audit-extractor/data/kosdaq_index.json"
+KOSDAQ_INDEX = f"{DATA_DIR}/kosdaq_index.json"
 
 if __name__ == "__main__":
     main(xlsx_prefix="코스닥_분기_결과",

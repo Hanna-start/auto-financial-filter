@@ -23,12 +23,12 @@ import json
 import pandas as pd
 import streamlit as st
 
-from engine import (DB, KR_CRITERIA, US_CRITERIA,
+from engine import (DB, DATA_DIR, KR_CRITERIA, US_CRITERIA,
                     load_company, compute, add_valuation, screen,
                     debt_ratio_display, TRADING_AVG_DAYS)
 import market_cache
 
-DATA = "D:/Agent_Project/dart-audit-extractor/data"
+DATA = DATA_DIR
 
 # 시장별 설정: 명단·시세캐시키·기준 프로파일. 통화·식별자 차이는 kind(KR/US)로 분기.
 MARKETS = {
