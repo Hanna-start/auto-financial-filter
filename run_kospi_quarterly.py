@@ -160,7 +160,7 @@ def main(xlsx_prefix="코스피_분기_결과", dash="dashboards/dashboard_kospi
     print(title)
     print("=" * 60)
     print(f"기준: 거래대금≥{MIN_TRADING_KRW/1e8:.0f}억 · 부채비율<{MAX_DEBT:.0f}% · "
-          f"매출성장(YoY)≥{MIN_GROWTH_YOY:.0f}% · TTM영업이익률≥{MIN_OP_MARGIN:.0f}% · 이익피크 · 원가율개선 · TTM영업현금>0")
+          f"매출성장(YoY)≥{MIN_GROWTH_YOY:.0f}% · TTM영업이익률≥{MIN_OP_MARGIN:.0f}% · 이익피크({KR_CRITERIA.min_peak_quarters}분기↑) · 원가율개선(원가 없으면 이익률) · TTM영업현금>0")
     print(f"\n단계별 통과:")
     print(f"  대상           : {n}")
     print(f"  ① 유동성       : {n_liq}  ({n_liq/n*100:.0f}%)")
@@ -226,7 +226,7 @@ def save_xlsx(results, path, price_date=None, sheet="분기 스크리닝"):
                 round(m["psr"], 2) if m.get("psr") is not None else None,
                 round(m["p_op"], 1) if m.get("p_op") is not None else None,
                 "O" if m.get("is_peak") else "X",
-                "O" if m.get("cogs_improving") else "X",
+                ("O(이익률)" if m.get("cost_basis") == "opm" else "O") if m.get("cogs_improving") else "X",
                 "O" if m.get("ttm_ocf_ok") else "X",
             ])
         wb.save(path)
@@ -291,7 +291,7 @@ td.num{{text-align:right;font-variant-numeric:tabular-nums}}td.num.ok{{color:var
 </style></head><body><div class="w">
 <h1>{e(title)}</h1>
 <p class="sub">실제 DART 분기 재무(TTM·YoY 기준) + FinanceDataReader 현재가·거래대금·시총 · 대상 {n}개사 · 생성 {datetime.now().strftime("%Y-%m-%d %H:%M")}{(" · 주가 기준일 " + e(price_date)) if price_date else ""}{(" · " + e(criteria_note)) if criteria_note else ""}</p>
-<div class="p"><h2>단계별 깔때기</h2>{fhtml}<p class="lg">판단: 규모·수익성=TTM(최근 4분기 합), 성장=YoY(같은 분기 전년). 분기값은 누적 차감으로 환산. 기준: 거래대금({TRADING_AVG_DAYS}일평균)≥{MIN_TRADING_KRW/1e8:.0f}억·부채비율&lt;{MAX_DEBT:.0f}%·매출성장≥{MIN_GROWTH_YOY:.0f}%·영업이익률(TTM)≥{MIN_OP_MARGIN:.0f}%·이익피크·원가율개선·TTM영업현금&gt;0</p></div>
+<div class="p"><h2>단계별 깔때기</h2>{fhtml}<p class="lg">판단: 규모·수익성=TTM(최근 4분기 합), 성장=YoY(같은 분기 전년). 분기값은 누적 차감으로 환산. 기준: 거래대금({TRADING_AVG_DAYS}일평균)≥{MIN_TRADING_KRW/1e8:.0f}억·부채비율&lt;{MAX_DEBT:.0f}%·매출성장≥{MIN_GROWTH_YOY:.0f}%·영업이익률(TTM)≥{MIN_OP_MARGIN:.0f}%·이익피크({KR_CRITERIA.min_peak_quarters}분기↑)·원가율개선(원가 없으면 이익률)·TTM영업현금&gt;0</p></div>
 <div class="p"><h2>최종 후보</h2><div class="cards">{cards}</div></div>
 <div class="p"><h2>전체 {n}개사 (통과 멀리 간 순 · 시총순)</h2><table><thead><tr><th>회사</th><th>결과</th><th>현재가</th><th>영업이익률(TTM)</th><th>매출성장(YoY)</th><th>부채비율</th><th>PER</th><th>PBR</th><th>TTM매출</th><th>거래대금</th></tr></thead><tbody>{trs}</tbody></table><p class="lg"><span style="color:var(--ok)">초록</span>=기준통과 / <span style="color:var(--no)">빨강</span>=미달. 거래대금은 FDR 최근 {TRADING_AVG_DAYS}거래일 평균(현재가·시총은 최근 거래일 종가).</p></div>
 </div></body></html>"""

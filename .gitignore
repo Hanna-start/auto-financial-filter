@@ -65,3 +65,11 @@ results/
 *.csv
 .kiro/
 .gstack/
+
+# Backtest price cache (re-downloadable)
+backtest/cache/
+
+# 로컬 작업 문서·개인 설정 (공개하지 않음)
+/CLAUDE.md
+/AGENTS.md
+/CONTEXT.md

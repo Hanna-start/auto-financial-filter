@@ -1,0 +1,54 @@
+{
+ "KOSPI": {
+  "invested_total": 9400760.0,
+  "realized": -719490.0,
+  "unrealized": -1574910.0,
+  "total_pnl": -2294400.0,
+  "return_on_invested": -0.24406537343789225,
+  "benchmark_pnl": -2728058.9140352462,
+  "check_summary": {
+   "positions": 31,
+   "no_yf_data": 0,
+   "gap_over_10pct": 0
+  }
+ },
+ "KOSDAQ": {
+  "invested_total": 4077405.0,
+  "realized": -220055.0,
+  "unrealized": -383440.0,
+  "total_pnl": -603495.0,
+  "return_on_invested": -0.14800957962233333,
+  "benchmark_pnl": -517627.3621301189,
+  "check_summary": {
+   "positions": 49,
+   "no_yf_data": 0,
+   "gap_over_10pct": 0
+  }
+ },
+ "US_SP500": {
+  "invested_total": 29693.789999999997,
+  "realized": 339.97000000000014,
+  "unrealized": -2393.91,
+  "total_pnl": -2053.9399999999996,
+  "return_on_invested": -0.06917069191908476,
+  "benchmark_pnl": -405.91838025460123,
+  "check_summary": {
+   "positions": 89,
+   "no_yf_data": 0,
+   "gap_over_10pct": 0
+  }
+ },
+ "US_ALL": {
+  "invested_total": 50126.29999999995,
+  "realized": -156.94999999999982,
+  "unrealized": -4026.88601,
+  "total_pnl": -4183.83601,
+  "return_on_invested": -0.0834658853735465,
+  "benchmark_pnl": -634.4829055288302,
+  "check_summary": {
+   "positions": 231,
+   "no_yf_data": 1,
+   "gap_over_10pct": 0
+  }
+ }
+}

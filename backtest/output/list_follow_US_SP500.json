@@ -1,0 +1,2404 @@
+{
+ "benchmark_pnl": -405.91838025460123,
+ "checks": [
+  {
+   "code": "BKNG",
+   "name": "Booking Holdings",
+   "bought": "2026-06-08",
+   "end": "2026-09-29",
+   "ours": 0.00024645717806515144,
+   "yf": 0.00024641580641282523,
+   "gap": 4.137165232620532e-08
+  },
+  {
+   "code": "BSX",
+   "name": "Boston Scientific",
+   "bought": "2026-06-08",
+   "end": "2026-09-29",
+   "ours": -0.09897330595482545,
+   "yf": -0.09897329813785594,
+   "gap": -7.81696951612787e-09
+  },
+  {
+   "code": "CRM",
+   "name": "Salesforce",
+   "bought": "2026-06-08",
+   "end": "2026-09-29",
+   "ours": 0.23423719528896192,
+   "yf": 0.23423716128184524,
+   "gap": 3.40071166782252e-08
+  },
+  {
+   "code": "FSLR",
+   "name": "First Solar",
+   "bought": "2026-06-08",
+   "end": "2026-09-29",
+   "ours": -0.3575293220523621,
+   "yf": -0.3575293828222137,
+   "gap": 6.076985159531034e-08
+  },
+  {
+   "code": "IDXX",
+   "name": "Idexx Laboratories",
+   "bought": "2026-06-08",
+   "end": "2026-09-29",
+   "ours": -0.0494146158917973,
+   "yf": -0.04941458259215126,
+   "gap": -3.329964604059654e-08
+  },
+  {
+   "code": "KDP",
+   "name": "Keurig Dr Pepper",
+   "bought": "2026-06-08",
+   "end": "2026-09-29",
+   "ours": 0.009105691056910503,
+   "yf": 0.009105713386845737,
+   "gap": -2.2329935234211007e-08
+  },
+  {
+   "code": "META",
+   "name": "Meta Platforms",
+   "bought": "2026-06-08",
+   "end": "2026-09-29",
+   "ours": 0.2620475238729736,
+   "yf": 0.26204745475720537,
+   "gap": 6.911576821977405e-08
+  },
+  {
+   "code": "NOW",
+   "name": "ServiceNow",
+   "bought": "2026-06-08",
+   "end": "2026-09-29",
+   "ours": 0.13792801471232163,
+   "yf": 0.13792801176339164,
+   "gap": 2.948929989088356e-09
+  },
+  {
+   "code": "PH",
+   "name": "Parker Hannifin",
+   "bought": "2026-06-08",
+   "end": "2026-09-29",
+   "ours": 0.09877256154177139,
+   "yf": 0.09877253778776485,
+   "gap": 2.3754006539533634e-08
+  },
+  {
+   "code": "PTC",
+   "name": "PTC Inc.",
+   "bought": "2026-06-08",
+   "end": "2026-09-29",
+   "ours": 0.01095024619681051,
+   "yf": 0.010950173838270905,
+   "gap": 7.235853960452232e-08
+  },
+  {
+   "code": "RMD",
+   "name": "ResMed",
+   "bought": "2026-06-08",
+   "end": "2026-09-29",
+   "ours": 0.153722688205447,
+   "yf": 0.15372270133183763,
+   "gap": -1.312639064110499e-08
+  },
+  {
+   "code": "SYK",
+   "name": "Stryker Corporation",
+   "bought": "2026-06-08",
+   "end": "2026-09-29",
+   "ours": -0.07548170994594239,
+   "yf": -0.07548174263843,
+   "gap": 3.2692487605956444e-08
+  },
+  {
+   "code": "TTD",
+   "name": "Trade Desk (The)",
+   "bought": "2026-06-08",
+   "end": "2026-09-29",
+   "ours": -0.3798250128667009,
+   "yf": -0.3798250127909173,
+   "gap": -7.578360161630826e-11
+  },
+  {
+   "code": "ALLE",
+   "name": "Allegion",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": 0.22968538892105772,
+   "yf": 0.2296854782815283,
+   "gap": -8.936047057872543e-08
+  },
+  {
+   "code": "EQIX",
+   "name": "Equinix",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.031489160518876735,
+   "yf": -0.031489191174030484,
+   "gap": 3.065515374878203e-08
+  },
+  {
+   "code": "GD",
+   "name": "General Dynamics",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": 0.0924956369982548,
+   "yf": 0.09249560863303863,
+   "gap": 2.8365216175885166e-08
+  },
+  {
+   "code": "INCY",
+   "name": "Incyte",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.19902623211446735,
+   "yf": 0.199026221192099,
+   "gap": 1.0922368343102562e-08
+  },
+  {
+   "code": "ISRG",
+   "name": "Intuitive Surgical",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.024414132486084927,
+   "yf": 0.024414136256496688,
+   "gap": -3.770411760584125e-09
+  },
+  {
+   "code": "KMI",
+   "name": "Kinder Morgan",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.02205177372962619,
+   "yf": 0.022051729195270875,
+   "gap": 4.453435531459604e-08
+  },
+  {
+   "code": "MKC",
+   "name": "McCormick & Company",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.00537190082644623,
+   "yf": -0.005371944794081207,
+   "gap": 4.3967634977271075e-08
+  },
+  {
+   "code": "PM",
+   "name": "Philip Morris International",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.05642083548220733,
+   "yf": -0.0564207711551431,
+   "gap": -6.432706423087353e-08
+  },
+  {
+   "code": "RL",
+   "name": "Ralph Lauren Corporation",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.07743060211881447,
+   "yf": 0.07743058775536737,
+   "gap": 1.4363447098375559e-08
+  },
+  {
+   "code": "SPGI",
+   "name": "S&P Global",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": 0.17734743279398657,
+   "yf": 0.17734736506829574,
+   "gap": 6.772569083324242e-08
+  },
+  {
+   "code": "TRMB",
+   "name": "Trimble Inc.",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.043076386466689986,
+   "yf": -0.043076407640917136,
+   "gap": 2.1174227149423075e-08
+  },
+  {
+   "code": "UBER",
+   "name": "Uber",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.06023408506993999,
+   "yf": -0.06023410459262124,
+   "gap": 1.9522681249384277e-08
+  },
+  {
+   "code": "VRTX",
+   "name": "Vertex Pharmaceuticals",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.01708655288288119,
+   "yf": -0.01708655351645383,
+   "gap": 6.33572638797375e-10
+  },
+  {
+   "code": "WAB",
+   "name": "Wabtec",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.12899125678850676,
+   "yf": 0.12899121674896996,
+   "gap": 4.003953679720951e-08
+  },
+  {
+   "code": "ADBE",
+   "name": "Adobe Inc.",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.07575819421200869,
+   "yf": -0.07575824483134141,
+   "gap": 5.0619332725432287e-08
+  },
+  {
+   "code": "AME",
+   "name": "Ametek",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.044877185217968574,
+   "yf": 0.04487718312282696,
+   "gap": 2.0951416157544145e-09
+  },
+  {
+   "code": "ANET",
+   "name": "Arista Networks",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.1645140664961635,
+   "yf": 0.16451414316139878,
+   "gap": -7.666523527127822e-08
+  },
+  {
+   "code": "APH",
+   "name": "Amphenol",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.10417827298050142,
+   "yf": 0.1041782090475265,
+   "gap": 6.393297491413819e-08
+  },
+  {
+   "code": "AVGO",
+   "name": "Broadcom",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.18229954614220878,
+   "yf": -0.18229958950549285,
+   "gap": 4.336328407461565e-08
+  },
+  {
+   "code": "DXCM",
+   "name": "Dexcom",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.07687287914382668,
+   "yf": 0.07687286842222396,
+   "gap": 1.0721602716756706e-08
+  },
+  {
+   "code": "EME",
+   "name": "Emcor",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.20956797242015557,
+   "yf": -0.2095679217009737,
+   "gap": -5.071918185439728e-08
+  },
+  {
+   "code": "FAST",
+   "name": "Fastenal",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.1491304347826088,
+   "yf": 0.14913044805112086,
+   "gap": -1.3268512066844096e-08
+  },
+  {
+   "code": "FFIV",
+   "name": "F5, Inc.",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.17049900300360943,
+   "yf": -0.17049897114190538,
+   "gap": -3.186170405289346e-08
+  },
+  {
+   "code": "FICO",
+   "name": "Fair Isaac",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.4142577898520714,
+   "yf": -0.41425777124762486,
+   "gap": -1.8604446538894592e-08
+  },
+  {
+   "code": "GLW",
+   "name": "Corning Inc.",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.42092353631225343,
+   "yf": -0.42092352371780073,
+   "gap": -1.259445270296311e-08
+  },
+  {
+   "code": "GOOGL",
+   "name": "Alphabet Inc. (Class A)",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.18758085381630007,
+   "yf": -0.1875808382770785,
+   "gap": -1.553922157615517e-08
+  },
+  {
+   "code": "GRMN",
+   "name": "Garmin",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.22016749564256255,
+   "yf": 0.220167471099731,
+   "gap": 2.4542831544849264e-08
+  },
+  {
+   "code": "HUBB",
+   "name": "Hubbell Incorporated",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.09653011153949242,
+   "yf": -0.09653012688298324,
+   "gap": 1.534349081122599e-08
+  },
+  {
+   "code": "HWM",
+   "name": "Howmet Aerospace",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.10245386331372952,
+   "yf": -0.1024539016546766,
+   "gap": 3.834094708388136e-08
+  },
+  {
+   "code": "INTU",
+   "name": "Intuit",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.11446433831953118,
+   "yf": -0.11446433865630357,
+   "gap": 3.367723877545359e-10
+  },
+  {
+   "code": "LRCX",
+   "name": "Lam Research",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.3894899059947603,
+   "yf": -0.3894899233208843,
+   "gap": 1.7326123979977126e-08
+  },
+  {
+   "code": "MNST",
+   "name": "Monster Beverage",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.0421611845823443,
+   "yf": -0.04216122194492211,
+   "gap": 3.736257780939667e-08
+  },
+  {
+   "code": "MPWR",
+   "name": "Monolithic Power Systems",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.15606280224220437,
+   "yf": -0.156062846972587,
+   "gap": 4.47303826200951e-08
+  },
+  {
+   "code": "MSCI",
+   "name": "MSCI Inc.",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.05844694331110878,
+   "yf": 0.05844692687776942,
+   "gap": 1.6433339355970134e-08
+  },
+  {
+   "code": "MSFT",
+   "name": "Microsoft",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.1832709962597756,
+   "yf": 0.18327105397195464,
+   "gap": -5.7712179035718236e-08
+  },
+  {
+   "code": "MU",
+   "name": "Micron Technology",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.2726487443114781,
+   "yf": -0.27264874361248803,
+   "gap": -6.989900880327582e-10
+  },
+  {
+   "code": "NFLX",
+   "name": "Netflix",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.25484027105517915,
+   "yf": -0.25484024339467437,
+   "gap": -2.7660504775539607e-08
+  },
+  {
+   "code": "NVDA",
+   "name": "Nvidia",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.2688362730061349,
+   "yf": -0.2688362562402955,
+   "gap": -1.6765839383481307e-08
+  },
+  {
+   "code": "PLTR",
+   "name": "Palantir Technologies",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.23389755990327532,
+   "yf": 0.23389754439382915,
+   "gap": 1.550944617179084e-08
+  },
+  {
+   "code": "PODD",
+   "name": "Insulet Corporation",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.09055507887268166,
+   "yf": -0.09055509021277208,
+   "gap": 1.1340090422251592e-08
+  },
+  {
+   "code": "ROST",
+   "name": "Ross Stores",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.04797291355201827,
+   "yf": -0.04797293004111525,
+   "gap": 1.6489096976712858e-08
+  },
+  {
+   "code": "RTX",
+   "name": "RTX Corporation",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.11395947609985457,
+   "yf": 0.1139594771802277,
+   "gap": -1.0803731242958747e-09
+  },
+  {
+   "code": "TEL",
+   "name": "TE Connectivity",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.04440445503623369,
+   "yf": 0.04440447865235231,
+   "gap": -2.361611861623203e-08
+  },
+  {
+   "code": "TPL",
+   "name": "Texas Pacific Land Corporation",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.3246831928106225,
+   "yf": -0.3246832455158868,
+   "gap": 5.270526426404132e-08
+  },
+  {
+   "code": "V",
+   "name": "Visa Inc.",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.3412268902305502,
+   "yf": 0.3412268338923339,
+   "gap": 5.6338216314344436e-08
+  },
+  {
+   "code": "VEEV",
+   "name": "Veeva Systems",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": 0.5836522363071037,
+   "yf": 0.5836522207860211,
+   "gap": 1.5521082641356543e-08
+  },
+  {
+   "code": "WDC",
+   "name": "Western Digital",
+   "bought": "2026-06-08",
+   "end": "2026-11-30",
+   "ours": -0.389615318922817,
+   "yf": -0.38961530117206544,
+   "gap": -1.7750751535317022e-08
+  },
+  {
+   "code": "ADI",
+   "name": "Analog Devices",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.11890412334890266,
+   "yf": -0.11890413831140823,
+   "gap": 1.4962505567872597e-08
+  },
+  {
+   "code": "AMAT",
+   "name": "Applied Materials",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.3522978066834632,
+   "yf": -0.35229780950060385,
+   "gap": 2.817140631883319e-09
+  },
+  {
+   "code": "AMD",
+   "name": "Advanced Micro Devices",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.29591651990717127,
+   "yf": -0.2959165304040102,
+   "gap": 1.0496838953599763e-08
+  },
+  {
+   "code": "APP",
+   "name": "AppLovin",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": 0.3377609108159392,
+   "yf": 0.33776087481992323,
+   "gap": 3.599601594572732e-08
+  },
+  {
+   "code": "CBOE",
+   "name": "Cboe Global Markets",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": 0.3702005730659026,
+   "yf": 0.3702005497477914,
+   "gap": 2.3318111219694515e-08
+  },
+  {
+   "code": "CDNS",
+   "name": "Cadence Design Systems",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.053212820433722996,
+   "yf": -0.05321281822954749,
+   "gap": -2.2041755087798265e-09
+  },
+  {
+   "code": "CIEN",
+   "name": "Ciena",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.2212047785416431,
+   "yf": -0.2212047976877768,
+   "gap": 1.9146133678482613e-08
+  },
+  {
+   "code": "DLR",
+   "name": "Digital Realty",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.07068418667874943,
+   "yf": -0.07068416345779238,
+   "gap": -2.32209570460995e-08
+  },
+  {
+   "code": "FIS",
+   "name": "Fidelity National Information Services",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.1724137931034483,
+   "yf": -0.17241374380011576,
+   "gap": -4.9303332527728116e-08
+  },
+  {
+   "code": "FRT",
+   "name": "Federal Realty Investment Trust",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": 0.030441539446018906,
+   "yf": 0.03044155635464607,
+   "gap": -1.6908627165079793e-08
+  },
+  {
+   "code": "GWW",
+   "name": "W. W. Grainger",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": 0.14716458311643588,
+   "yf": 0.14716458575799152,
+   "gap": -2.6415556408920793e-09
+  },
+  {
+   "code": "LITE",
+   "name": "Lumentum",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.4342622933979805,
+   "yf": -0.43426229775430947,
+   "gap": 4.356328964227885e-09
+  },
+  {
+   "code": "MDT",
+   "name": "Medtronic",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": 0.08784016534619354,
+   "yf": 0.08784018656056114,
+   "gap": -2.1214367595945305e-08
+  },
+  {
+   "code": "NDAQ",
+   "name": "Nasdaq, Inc.",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": 0.19085465432770832,
+   "yf": 0.19085464420814313,
+   "gap": 1.0119565185817692e-08
+  },
+  {
+   "code": "NDSN",
+   "name": "Nordson Corporation",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.013807544077929057,
+   "yf": -0.013807507085314308,
+   "gap": -3.699261474920945e-08
+  },
+  {
+   "code": "NXPI",
+   "name": "NXP Semiconductors",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": 0.08999027360764589,
+   "yf": 0.08999026798090859,
+   "gap": 5.6267372983143105e-09
+  },
+  {
+   "code": "OKE",
+   "name": "Oneok",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": 0.01197329035229111,
+   "yf": 0.011973300808420628,
+   "gap": -1.0456129517777413e-08
+  },
+  {
+   "code": "TER",
+   "name": "Teradyne",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.41293236067688943,
+   "yf": -0.4129323295289721,
+   "gap": -3.1147917356477706e-08
+  },
+  {
+   "code": "TT",
+   "name": "Trane Technologies",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.09376851994117508,
+   "yf": -0.09376852337429209,
+   "gap": 3.4331170128965027e-09
+  },
+  {
+   "code": "WDAY",
+   "name": "Workday, Inc.",
+   "bought": "2026-09-29",
+   "end": "2026-11-30",
+   "ours": -0.0611619178516678,
+   "yf": -0.06116187649955296,
+   "gap": -4.135211484346257e-08
+  },
+  {
+   "code": "ABNB",
+   "name": "Airbnb",
+   "bought": "2026-11-30",
+   "end": "2026-11-30",
+   "ours": 0.0,
+   "yf": 0.0,
+   "gap": 0.0
+  },
+  {
+   "code": "CSCO",
+   "name": "Cisco",
+   "bought": "2026-11-30",
+   "end": "2026-11-30",
+   "ours": 0.0,
+   "yf": 0.0,
+   "gap": 0.0
+  },
+  {
+   "code": "CTAS",
+   "name": "Cintas",
+   "bought": "2026-11-30",
+   "end": "2026-11-30",
+   "ours": 0.0,
+   "yf": 0.0,
+   "gap": 0.0
+  },
+  {
+   "code": "DIS",
+   "name": "Walt Disney Company (The)",
+   "bought": "2026-11-30",
+   "end": "2026-11-30",
+   "ours": 0.0,
+   "yf": 0.0,
+   "gap": 0.0
+  },
+  {
+   "code": "ECL",
+   "name": "Ecolab",
+   "bought": "2026-11-30",
+   "end": "2026-11-30",
+   "ours": 0.0,
+   "yf": 0.0,
+   "gap": 0.0
+  },
+  {
+   "code": "PH",
+   "name": "Parker Hannifin",
+   "bought": "2026-11-30",
+   "end": "2026-11-30",
+   "ours": 0.0,
+   "yf": 0.0,
+   "gap": 0.0
+  },
+  {
+   "code": "STX",
+   "name": "Seagate Technology",
+   "bought": "2026-11-30",
+   "end": "2026-11-30",
+   "ours": 0.0,
+   "yf": 0.0,
+   "gap": 0.0
+  },
+  {
+   "code": "TKO",
+   "name": "TKO Group Holdings",
+   "bought": "2026-11-30",
+   "end": "2026-11-30",
+   "ours": 0.0,
+   "yf": 0.0,
+   "gap": 0.0
+  },
+  {
+   "code": "ZBRA",
+   "name": "Zebra Technologies",
+   "bought": "2026-11-30",
+   "end": "2026-11-30",
+   "ours": 0.0,
+   "yf": 0.0,
+   "gap": 0.0
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-06-08",
+   "file": "미국_분기_결과_20260609_130313.xlsx",
+   "finals": 52,
+   "bought": 52,
+   "sold": 0
+  },
+  {
+   "date": "2026-06-09",
+   "file": "미국_분기_결과_20260610_194234.xlsx",
+   "finals": 52,
+   "bought": 0,
+   "sold": 0
+  },
+  {
+   "date": "2026-06-12",
+   "file": "미국_분기_결과_20260615_081020.xlsx",
+   "finals": 52,
+   "bought": 0,
+   "sold": 0
+  },
+  {
+   "date": "2026-06-18",
+   "file": "미국_분기_결과_20260619_164144.xlsx",
+   "finals": 52,
+   "bought": 0,
+   "sold": 0
+  },
+  {
+   "date": "2026-09-29",
+   "file": "미국_분기_결과_20261001_022122.xlsx",
+   "finals": 67,
+   "bought": 28,
+   "sold": 13
+  },
+  {
+   "date": "2026-11-30",
+   "file": "미국_분기_결과_20261201_172338.xlsx",
+   "finals": 62,
+   "bought": 9,
+   "sold": 14
+  }
+ ],
+ "trades": [
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "ADBE",
+   "name": "Adobe Inc.",
+   "price": 244.99
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "AME",
+   "name": "Ametek",
+   "price": 225.95
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "ANET",
+   "name": "Arista Networks",
+   "price": 156.4
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "APH",
+   "name": "Amphenol",
+   "price": 143.6
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "AVGO",
+   "name": "Broadcom",
+   "price": 396.6
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "BKNG",
+   "name": "Booking Holdings",
+   "price": 162.3
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "BSX",
+   "name": "Boston Scientific",
+   "price": 48.7
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "CRM",
+   "name": "Salesforce",
+   "price": 182.55
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "DXCM",
+   "name": "Dexcom",
+   "price": 76.62
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "EME",
+   "name": "Emcor",
+   "price": 823.79
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "FAST",
+   "name": "Fastenal",
+   "price": 46
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "FFIV",
+   "name": "F5, Inc.",
+   "price": 396.19
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "FICO",
+   "name": "Fair Isaac",
+   "price": 1207.34
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "FSLR",
+   "name": "First Solar",
+   "price": 275.39
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "GLW",
+   "name": "Corning Inc.",
+   "price": 187.54
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "GOOGL",
+   "name": "Alphabet Inc. (Class A)",
+   "price": 363.31
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "GRMN",
+   "name": "Garmin",
+   "price": 235.23
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "HUBB",
+   "name": "Hubbell Incorporated",
+   "price": 485.03
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "HWM",
+   "name": "Howmet Aerospace",
+   "price": 246.55
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "IDXX",
+   "name": "Idexx Laboratories",
+   "price": 561.17
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "INCY",
+   "name": "Incyte",
+   "price": 100.64
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "INTU",
+   "name": "Intuit",
+   "price": 305.51
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "ISRG",
+   "name": "Intuitive Surgical",
+   "price": 418.61
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "KDP",
+   "name": "Keurig Dr Pepper",
+   "price": 30.75
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "KMI",
+   "name": "Kinder Morgan",
+   "price": 31.29
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "LRCX",
+   "name": "Lam Research",
+   "price": 324.45
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "META",
+   "name": "Meta Platforms",
+   "price": 585.39
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "MNST",
+   "name": "Monster Beverage",
+   "price": 88.47
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "MPWR",
+   "name": "Monolithic Power Systems",
+   "price": 1559.18
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "MSCI",
+   "name": "MSCI Inc.",
+   "price": 602.94
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "MSFT",
+   "name": "Microsoft",
+   "price": 411.74
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "MU",
+   "name": "Micron Technology",
+   "price": 949.28
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "NFLX",
+   "name": "Netflix",
+   "price": 82.64
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "NOW",
+   "name": "ServiceNow",
+   "price": 114.19
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "NVDA",
+   "name": "Nvidia",
+   "price": 208.64
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "PH",
+   "name": "Parker Hannifin",
+   "price": 883.14
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "PLTR",
+   "name": "Palantir Technologies",
+   "price": 136.47
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "PODD",
+   "name": "Insulet Corporation",
+   "price": 151.51
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "PTC",
+   "name": "PTC Inc.",
+   "price": 136.07
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "RL",
+   "name": "Ralph Lauren Corporation",
+   "price": 372.85
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "RMD",
+   "name": "ResMed",
+   "price": 193.14
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "ROST",
+   "name": "Ross Stores",
+   "price": 227.42
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "RTX",
+   "name": "RTX Corporation",
+   "price": 178.66
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "SYK",
+   "name": "Stryker Corporation",
+   "price": 301.53
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "TEL",
+   "name": "TE Connectivity",
+   "price": 205.61
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "TPL",
+   "name": "Texas Pacific Land Corporation",
+   "price": 396.14
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "TTD",
+   "name": "Trade Desk (The)",
+   "price": 19.43
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "UBER",
+   "name": "Uber",
+   "price": 70.06
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "V",
+   "name": "Visa Inc.",
+   "price": 319.67
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "VEEV",
+   "name": "Veeva Systems",
+   "price": 167.24
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "WAB",
+   "name": "Wabtec",
+   "price": 259.63
+  },
+  {
+   "date": "2026-06-08",
+   "side": "BUY",
+   "code": "WDC",
+   "name": "Western Digital",
+   "price": 526.93
+  },
+  {
+   "date": "2026-09-29",
+   "side": "SELL",
+   "code": "BKNG",
+   "name": "Booking Holdings",
+   "price": 162.34,
+   "split_factor": 1.0,
+   "cost": 162.3,
+   "pnl": 0.03999999999999204,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-09-29",
+   "side": "SELL",
+   "code": "BSX",
+   "name": "Boston Scientific",
+   "price": 43.88,
+   "split_factor": 1.0,
+   "cost": 48.7,
+   "pnl": -4.82,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-09-29",
+   "side": "SELL",
+   "code": "CRM",
+   "name": "Salesforce",
+   "price": 225.31,
+   "split_factor": 1.0,
+   "cost": 182.55,
+   "pnl": 42.75999999999999,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-09-29",
+   "side": "SELL",
+   "code": "FSLR",
+   "name": "First Solar",
+   "price": 176.93,
+   "split_factor": 1.0,
+   "cost": 275.39,
+   "pnl": -98.45999999999998,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-09-29",
+   "side": "SELL",
+   "code": "IDXX",
+   "name": "Idexx Laboratories",
+   "price": 533.44,
+   "split_factor": 1.0,
+   "cost": 561.17,
+   "pnl": -27.729999999999905,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-09-29",
+   "side": "SELL",
+   "code": "KDP",
+   "name": "Keurig Dr Pepper",
+   "price": 31.03,
+   "split_factor": 1.0,
+   "cost": 30.75,
+   "pnl": 0.28000000000000114,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-09-29",
+   "side": "SELL",
+   "code": "META",
+   "name": "Meta Platforms",
+   "price": 738.79,
+   "split_factor": 1.0,
+   "cost": 585.39,
+   "pnl": 153.39999999999998,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-09-29",
+   "side": "SELL",
+   "code": "NOW",
+   "name": "ServiceNow",
+   "price": 129.94,
+   "split_factor": 1.0,
+   "cost": 114.19,
+   "pnl": 15.75,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-09-29",
+   "side": "SELL",
+   "code": "PH",
+   "name": "Parker Hannifin",
+   "price": 970.37,
+   "split_factor": 1.0,
+   "cost": 883.14,
+   "pnl": 87.23000000000002,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-09-29",
+   "side": "SELL",
+   "code": "PTC",
+   "name": "PTC Inc.",
+   "price": 137.56,
+   "split_factor": 1.0,
+   "cost": 136.07,
+   "pnl": 1.490000000000009,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-09-29",
+   "side": "SELL",
+   "code": "RMD",
+   "name": "ResMed",
+   "price": 222.83,
+   "split_factor": 1.0,
+   "cost": 193.14,
+   "pnl": 29.690000000000026,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-09-29",
+   "side": "SELL",
+   "code": "SYK",
+   "name": "Stryker Corporation",
+   "price": 278.77,
+   "split_factor": 1.0,
+   "cost": 301.53,
+   "pnl": -22.75999999999999,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-09-29",
+   "side": "SELL",
+   "code": "TTD",
+   "name": "Trade Desk (The)",
+   "price": 12.05,
+   "split_factor": 1.0,
+   "cost": 19.43,
+   "pnl": -7.379999999999999,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "ADI",
+   "name": "Analog Devices",
+   "price": 398.22
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "ALLE",
+   "name": "Allegion",
+   "price": 155.43
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "AMAT",
+   "name": "Applied Materials",
+   "price": 512.01
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "AMD",
+   "name": "Advanced Micro Devices",
+   "price": 607.57
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "APP",
+   "name": "AppLovin",
+   "price": 305.66
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "CBOE",
+   "name": "Cboe Global Markets",
+   "price": 261.75
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "CDNS",
+   "name": "Cadence Design Systems",
+   "price": 324.17
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "CIEN",
+   "name": "Ciena",
+   "price": 354.92
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "DLR",
+   "name": "Digital Realty",
+   "price": 176.56
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "EQIX",
+   "name": "Equinix",
+   "price": 1015.27
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "FIS",
+   "name": "Fidelity National Information Services",
+   "price": 33.35
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "FRT",
+   "name": "Federal Realty Investment Trust",
+   "price": 109.39
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "GD",
+   "name": "General Dynamics",
+   "price": 332.34
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "GWW",
+   "name": "W. W. Grainger",
+   "price": 1248.67
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "LITE",
+   "name": "Lumentum",
+   "price": 973.49
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "MDT",
+   "name": "Medtronic",
+   "price": 87.09
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "MKC",
+   "name": "McCormick & Company",
+   "price": 48.4
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "NDAQ",
+   "name": "Nasdaq, Inc.",
+   "price": 91.85
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "NDSN",
+   "name": "Nordson Corporation",
+   "price": 329.53
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "NXPI",
+   "name": "NXP Semiconductors",
+   "price": 236.47
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "OKE",
+   "name": "Oneok",
+   "price": 86.86
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "PM",
+   "name": "Philip Morris International",
+   "price": 193.9
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "SPGI",
+   "name": "S&P Global",
+   "price": 392.45
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "TER",
+   "name": "Teradyne",
+   "price": 403.02
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "TRMB",
+   "name": "Trimble Inc.",
+   "price": 57.34
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "TT",
+   "name": "Trane Technologies",
+   "price": 455.59
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "VRTX",
+   "name": "Vertex Pharmaceuticals",
+   "price": 526.73
+  },
+  {
+   "date": "2026-09-29",
+   "side": "BUY",
+   "code": "WDAY",
+   "name": "Workday, Inc.",
+   "price": 189.17
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "ALLE",
+   "name": "Allegion",
+   "price": 191.13,
+   "split_factor": 1.0,
+   "cost": 155.43,
+   "pnl": 35.69999999999999,
+   "bought": "2026-09-29"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "EQIX",
+   "name": "Equinix",
+   "price": 983.3,
+   "split_factor": 1.0,
+   "cost": 1015.27,
+   "pnl": -31.970000000000027,
+   "bought": "2026-09-29"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "GD",
+   "name": "General Dynamics",
+   "price": 363.08,
+   "split_factor": 1.0,
+   "cost": 332.34,
+   "pnl": 30.74000000000001,
+   "bought": "2026-09-29"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "INCY",
+   "name": "Incyte",
+   "price": 120.67,
+   "split_factor": 1.0,
+   "cost": 100.64,
+   "pnl": 20.03,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "ISRG",
+   "name": "Intuitive Surgical",
+   "price": 428.83,
+   "split_factor": 1.0,
+   "cost": 418.61,
+   "pnl": 10.21999999999997,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "KMI",
+   "name": "Kinder Morgan",
+   "price": 31.98,
+   "split_factor": 1.0,
+   "cost": 31.29,
+   "pnl": 0.6900000000000013,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "MKC",
+   "name": "McCormick & Company",
+   "price": 48.14,
+   "split_factor": 1.0,
+   "cost": 48.4,
+   "pnl": -0.259999999999998,
+   "bought": "2026-09-29"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "PM",
+   "name": "Philip Morris International",
+   "price": 182.96,
+   "split_factor": 1.0,
+   "cost": 193.9,
+   "pnl": -10.939999999999998,
+   "bought": "2026-09-29"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "RL",
+   "name": "Ralph Lauren Corporation",
+   "price": 401.72,
+   "split_factor": 1.0,
+   "cost": 372.85,
+   "pnl": 28.870000000000005,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "SPGI",
+   "name": "S&P Global",
+   "price": 462.05,
+   "split_factor": 1.0,
+   "cost": 392.45,
+   "pnl": 69.60000000000002,
+   "bought": "2026-09-29"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "TRMB",
+   "name": "Trimble Inc.",
+   "price": 54.87,
+   "split_factor": 1.0,
+   "cost": 57.34,
+   "pnl": -2.470000000000006,
+   "bought": "2026-09-29"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "UBER",
+   "name": "Uber",
+   "price": 65.84,
+   "split_factor": 1.0,
+   "cost": 70.06,
+   "pnl": -4.219999999999999,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "VRTX",
+   "name": "Vertex Pharmaceuticals",
+   "price": 517.73,
+   "split_factor": 1.0,
+   "cost": 526.73,
+   "pnl": -9.0,
+   "bought": "2026-09-29"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "SELL",
+   "code": "WAB",
+   "name": "Wabtec",
+   "price": 293.12,
+   "split_factor": 1.0,
+   "cost": 259.63,
+   "pnl": 33.49000000000001,
+   "bought": "2026-06-08"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "BUY",
+   "code": "ABNB",
+   "name": "Airbnb",
+   "price": 178.11
+  },
+  {
+   "date": "2026-11-30",
+   "side": "BUY",
+   "code": "CSCO",
+   "name": "Cisco",
+   "price": 98.13
+  },
+  {
+   "date": "2026-11-30",
+   "side": "BUY",
+   "code": "CTAS",
+   "name": "Cintas",
+   "price": 225.8
+  },
+  {
+   "date": "2026-11-30",
+   "side": "BUY",
+   "code": "DIS",
+   "name": "Walt Disney Company (The)",
+   "price": 128.59
+  },
+  {
+   "date": "2026-11-30",
+   "side": "BUY",
+   "code": "ECL",
+   "name": "Ecolab",
+   "price": 309.72
+  },
+  {
+   "date": "2026-11-30",
+   "side": "BUY",
+   "code": "PH",
+   "name": "Parker Hannifin",
+   "price": 930.88
+  },
+  {
+   "date": "2026-11-30",
+   "side": "BUY",
+   "code": "STX",
+   "name": "Seagate Technology",
+   "price": 563.59
+  },
+  {
+   "date": "2026-11-30",
+   "side": "BUY",
+   "code": "TKO",
+   "name": "TKO Group Holdings",
+   "price": 197.64
+  },
+  {
+   "date": "2026-11-30",
+   "side": "BUY",
+   "code": "ZBRA",
+   "name": "Zebra Technologies",
+   "price": 329.66
+  }
+ ],
+ "open": [
+  {
+   "code": "ADBE",
+   "name": "Adobe Inc.",
+   "bought": "2026-06-08",
+   "cost": 244.99,
+   "date": "2026-11-30",
+   "price": 226.43,
+   "split_factor": 1.0,
+   "pnl": -18.560000000000002
+  },
+  {
+   "code": "AME",
+   "name": "Ametek",
+   "bought": "2026-06-08",
+   "cost": 225.95,
+   "date": "2026-11-30",
+   "price": 236.09,
+   "split_factor": 1.0,
+   "pnl": 10.140000000000015
+  },
+  {
+   "code": "ANET",
+   "name": "Arista Networks",
+   "bought": "2026-06-08",
+   "cost": 156.4,
+   "date": "2026-11-30",
+   "price": 182.13,
+   "split_factor": 1.0,
+   "pnl": 25.72999999999999
+  },
+  {
+   "code": "APH",
+   "name": "Amphenol",
+   "bought": "2026-06-08",
+   "cost": 143.6,
+   "date": "2026-11-30",
+   "price": 79.28,
+   "split_factor": 2.0,
+   "pnl": 14.960000000000008
+  },
+  {
+   "code": "AVGO",
+   "name": "Broadcom",
+   "bought": "2026-06-08",
+   "cost": 396.6,
+   "date": "2026-11-30",
+   "price": 324.3,
+   "split_factor": 1.0,
+   "pnl": -72.30000000000001
+  },
+  {
+   "code": "DXCM",
+   "name": "Dexcom",
+   "bought": "2026-06-08",
+   "cost": 76.62,
+   "date": "2026-11-30",
+   "price": 82.51,
+   "split_factor": 1.0,
+   "pnl": 5.890000000000001
+  },
+  {
+   "code": "EME",
+   "name": "Emcor",
+   "bought": "2026-06-08",
+   "cost": 823.79,
+   "date": "2026-11-30",
+   "price": 651.15,
+   "split_factor": 1.0,
+   "pnl": -172.64
+  },
+  {
+   "code": "FAST",
+   "name": "Fastenal",
+   "bought": "2026-06-08",
+   "cost": 46,
+   "date": "2026-11-30",
+   "price": 52.86,
+   "split_factor": 1.0,
+   "pnl": 6.859999999999999
+  },
+  {
+   "code": "FFIV",
+   "name": "F5, Inc.",
+   "bought": "2026-06-08",
+   "cost": 396.19,
+   "date": "2026-11-30",
+   "price": 328.64,
+   "split_factor": 1.0,
+   "pnl": -67.55000000000001
+  },
+  {
+   "code": "FICO",
+   "name": "Fair Isaac",
+   "bought": "2026-06-08",
+   "cost": 1207.34,
+   "date": "2026-11-30",
+   "price": 707.19,
+   "split_factor": 1.0,
+   "pnl": -500.14999999999986
+  },
+  {
+   "code": "GLW",
+   "name": "Corning Inc.",
+   "bought": "2026-06-08",
+   "cost": 187.54,
+   "date": "2026-11-30",
+   "price": 108.6,
+   "split_factor": 1.0,
+   "pnl": -78.94
+  },
+  {
+   "code": "GOOGL",
+   "name": "Alphabet Inc. (Class A)",
+   "bought": "2026-06-08",
+   "cost": 363.31,
+   "date": "2026-11-30",
+   "price": 295.16,
+   "split_factor": 1.0,
+   "pnl": -68.14999999999998
+  },
+  {
+   "code": "GRMN",
+   "name": "Garmin",
+   "bought": "2026-06-08",
+   "cost": 235.23,
+   "date": "2026-11-30",
+   "price": 287.02,
+   "split_factor": 1.0,
+   "pnl": 51.78999999999999
+  },
+  {
+   "code": "HUBB",
+   "name": "Hubbell Incorporated",
+   "bought": "2026-06-08",
+   "cost": 485.03,
+   "date": "2026-11-30",
+   "price": 438.21,
+   "split_factor": 1.0,
+   "pnl": -46.81999999999999
+  },
+  {
+   "code": "HWM",
+   "name": "Howmet Aerospace",
+   "bought": "2026-06-08",
+   "cost": 246.55,
+   "date": "2026-11-30",
+   "price": 221.29,
+   "split_factor": 1.0,
+   "pnl": -25.26000000000002
+  },
+  {
+   "code": "INTU",
+   "name": "Intuit",
+   "bought": "2026-06-08",
+   "cost": 305.51,
+   "date": "2026-11-30",
+   "price": 270.54,
+   "split_factor": 1.0,
+   "pnl": -34.96999999999997
+  },
+  {
+   "code": "LRCX",
+   "name": "Lam Research",
+   "bought": "2026-06-08",
+   "cost": 324.45,
+   "date": "2026-11-30",
+   "price": 198.08,
+   "split_factor": 1.0,
+   "pnl": -126.36999999999998
+  },
+  {
+   "code": "MNST",
+   "name": "Monster Beverage",
+   "bought": "2026-06-08",
+   "cost": 88.47,
+   "date": "2026-11-30",
+   "price": 42.37,
+   "split_factor": 2.0,
+   "pnl": -3.730000000000004
+  },
+  {
+   "code": "MPWR",
+   "name": "Monolithic Power Systems",
+   "bought": "2026-06-08",
+   "cost": 1559.18,
+   "date": "2026-11-30",
+   "price": 1315.85,
+   "split_factor": 1.0,
+   "pnl": -243.33000000000015
+  },
+  {
+   "code": "MSCI",
+   "name": "MSCI Inc.",
+   "bought": "2026-06-08",
+   "cost": 602.94,
+   "date": "2026-11-30",
+   "price": 638.18,
+   "split_factor": 1.0,
+   "pnl": 35.239999999999895
+  },
+  {
+   "code": "MSFT",
+   "name": "Microsoft",
+   "bought": "2026-06-08",
+   "cost": 411.74,
+   "date": "2026-11-30",
+   "price": 487.2,
+   "split_factor": 1.0,
+   "pnl": 75.45999999999998
+  },
+  {
+   "code": "MU",
+   "name": "Micron Technology",
+   "bought": "2026-06-08",
+   "cost": 949.28,
+   "date": "2026-11-30",
+   "price": 690.46,
+   "split_factor": 1.0,
+   "pnl": -258.81999999999994
+  },
+  {
+   "code": "NFLX",
+   "name": "Netflix",
+   "bought": "2026-06-08",
+   "cost": 82.64,
+   "date": "2026-11-30",
+   "price": 61.58,
+   "split_factor": 1.0,
+   "pnl": -21.060000000000002
+  },
+  {
+   "code": "NVDA",
+   "name": "Nvidia",
+   "bought": "2026-06-08",
+   "cost": 208.64,
+   "date": "2026-11-30",
+   "price": 152.55,
+   "split_factor": 1.0,
+   "pnl": -56.089999999999975
+  },
+  {
+   "code": "PLTR",
+   "name": "Palantir Technologies",
+   "bought": "2026-06-08",
+   "cost": 136.47,
+   "date": "2026-11-30",
+   "price": 168.39,
+   "split_factor": 1.0,
+   "pnl": 31.919999999999987
+  },
+  {
+   "code": "PODD",
+   "name": "Insulet Corporation",
+   "bought": "2026-06-08",
+   "cost": 151.51,
+   "date": "2026-11-30",
+   "price": 137.79,
+   "split_factor": 1.0,
+   "pnl": -13.719999999999999
+  },
+  {
+   "code": "ROST",
+   "name": "Ross Stores",
+   "bought": "2026-06-08",
+   "cost": 227.42,
+   "date": "2026-11-30",
+   "price": 216.51,
+   "split_factor": 1.0,
+   "pnl": -10.909999999999997
+  },
+  {
+   "code": "RTX",
+   "name": "RTX Corporation",
+   "bought": "2026-06-08",
+   "cost": 178.66,
+   "date": "2026-11-30",
+   "price": 199.02,
+   "split_factor": 1.0,
+   "pnl": 20.360000000000014
+  },
+  {
+   "code": "TEL",
+   "name": "TE Connectivity",
+   "bought": "2026-06-08",
+   "cost": 205.61,
+   "date": "2026-11-30",
+   "price": 214.74,
+   "split_factor": 1.0,
+   "pnl": 9.129999999999995
+  },
+  {
+   "code": "TPL",
+   "name": "Texas Pacific Land Corporation",
+   "bought": "2026-06-08",
+   "cost": 396.14,
+   "date": "2026-11-30",
+   "price": 267.52,
+   "split_factor": 1.0,
+   "pnl": -128.62
+  },
+  {
+   "code": "V",
+   "name": "Visa Inc.",
+   "bought": "2026-06-08",
+   "cost": 319.67,
+   "date": "2026-11-30",
+   "price": 428.75,
+   "split_factor": 1.0,
+   "pnl": 109.07999999999998
+  },
+  {
+   "code": "VEEV",
+   "name": "Veeva Systems",
+   "bought": "2026-06-08",
+   "cost": 167.24,
+   "date": "2026-11-30",
+   "price": 264.85,
+   "split_factor": 1.0,
+   "pnl": 97.61000000000001
+  },
+  {
+   "code": "WDC",
+   "name": "Western Digital",
+   "bought": "2026-06-08",
+   "cost": 526.93,
+   "date": "2026-11-30",
+   "price": 321.63,
+   "split_factor": 1.0,
+   "pnl": -205.29999999999995
+  },
+  {
+   "code": "ADI",
+   "name": "Analog Devices",
+   "bought": "2026-09-29",
+   "cost": 398.22,
+   "date": "2026-11-30",
+   "price": 350.87,
+   "split_factor": 1.0,
+   "pnl": -47.35000000000002
+  },
+  {
+   "code": "AMAT",
+   "name": "Applied Materials",
+   "bought": "2026-09-29",
+   "cost": 512.01,
+   "date": "2026-11-30",
+   "price": 331.63,
+   "split_factor": 1.0,
+   "pnl": -180.38
+  },
+  {
+   "code": "AMD",
+   "name": "Advanced Micro Devices",
+   "bought": "2026-09-29",
+   "cost": 607.57,
+   "date": "2026-11-30",
+   "price": 427.78,
+   "split_factor": 1.0,
+   "pnl": -179.79000000000008
+  },
+  {
+   "code": "APP",
+   "name": "AppLovin",
+   "bought": "2026-09-29",
+   "cost": 305.66,
+   "date": "2026-11-30",
+   "price": 408.9,
+   "split_factor": 1.0,
+   "pnl": 103.23999999999995
+  },
+  {
+   "code": "CBOE",
+   "name": "Cboe Global Markets",
+   "bought": "2026-09-29",
+   "cost": 261.75,
+   "date": "2026-11-30",
+   "price": 358.65,
+   "split_factor": 1.0,
+   "pnl": 96.89999999999998
+  },
+  {
+   "code": "CDNS",
+   "name": "Cadence Design Systems",
+   "bought": "2026-09-29",
+   "cost": 324.17,
+   "date": "2026-11-30",
+   "price": 306.92,
+   "split_factor": 1.0,
+   "pnl": -17.25
+  },
+  {
+   "code": "CIEN",
+   "name": "Ciena",
+   "bought": "2026-09-29",
+   "cost": 354.92,
+   "date": "2026-11-30",
+   "price": 276.41,
+   "split_factor": 1.0,
+   "pnl": -78.50999999999999
+  },
+  {
+   "code": "DLR",
+   "name": "Digital Realty",
+   "bought": "2026-09-29",
+   "cost": 176.56,
+   "date": "2026-11-30",
+   "price": 164.08,
+   "split_factor": 1.0,
+   "pnl": -12.47999999999999
+  },
+  {
+   "code": "FIS",
+   "name": "Fidelity National Information Services",
+   "bought": "2026-09-29",
+   "cost": 33.35,
+   "date": "2026-11-30",
+   "price": 27.6,
+   "split_factor": 1.0,
+   "pnl": -5.75
+  },
+  {
+   "code": "FRT",
+   "name": "Federal Realty Investment Trust",
+   "bought": "2026-09-29",
+   "cost": 109.39,
+   "date": "2026-11-30",
+   "price": 112.72,
+   "split_factor": 1.0,
+   "pnl": 3.3299999999999983
+  },
+  {
+   "code": "GWW",
+   "name": "W. W. Grainger",
+   "bought": "2026-09-29",
+   "cost": 1248.67,
+   "date": "2026-11-30",
+   "price": 1432.43,
+   "split_factor": 1.0,
+   "pnl": 183.76
+  },
+  {
+   "code": "LITE",
+   "name": "Lumentum",
+   "bought": "2026-09-29",
+   "cost": 973.49,
+   "date": "2026-11-30",
+   "price": 550.74,
+   "split_factor": 1.0,
+   "pnl": -422.75
+  },
+  {
+   "code": "MDT",
+   "name": "Medtronic",
+   "bought": "2026-09-29",
+   "cost": 87.09,
+   "date": "2026-11-30",
+   "price": 94.74,
+   "split_factor": 1.0,
+   "pnl": 7.6499999999999915
+  },
+  {
+   "code": "NDAQ",
+   "name": "Nasdaq, Inc.",
+   "bought": "2026-09-29",
+   "cost": 91.85,
+   "date": "2026-11-30",
+   "price": 109.38,
+   "split_factor": 1.0,
+   "pnl": 17.53
+  },
+  {
+   "code": "NDSN",
+   "name": "Nordson Corporation",
+   "bought": "2026-09-29",
+   "cost": 329.53,
+   "date": "2026-11-30",
+   "price": 324.98,
+   "split_factor": 1.0,
+   "pnl": -4.5499999999999545
+  },
+  {
+   "code": "NXPI",
+   "name": "NXP Semiconductors",
+   "bought": "2026-09-29",
+   "cost": 236.47,
+   "date": "2026-11-30",
+   "price": 257.75,
+   "split_factor": 1.0,
+   "pnl": 21.28
+  },
+  {
+   "code": "OKE",
+   "name": "Oneok",
+   "bought": "2026-09-29",
+   "cost": 86.86,
+   "date": "2026-11-30",
+   "price": 87.9,
+   "split_factor": 1.0,
+   "pnl": 1.0400000000000063
+  },
+  {
+   "code": "TER",
+   "name": "Teradyne",
+   "bought": "2026-09-29",
+   "cost": 403.02,
+   "date": "2026-11-30",
+   "price": 236.6,
+   "split_factor": 1.0,
+   "pnl": -166.42
+  },
+  {
+   "code": "TT",
+   "name": "Trane Technologies",
+   "bought": "2026-09-29",
+   "cost": 455.59,
+   "date": "2026-11-30",
+   "price": 412.87,
+   "split_factor": 1.0,
+   "pnl": -42.71999999999997
+  },
+  {
+   "code": "WDAY",
+   "name": "Workday, Inc.",
+   "bought": "2026-09-29",
+   "cost": 189.17,
+   "date": "2026-11-30",
+   "price": 177.6,
+   "split_factor": 1.0,
+   "pnl": -11.569999999999993
+  },
+  {
+   "code": "ABNB",
+   "name": "Airbnb",
+   "bought": "2026-11-30",
+   "cost": 178.11,
+   "date": "2026-11-30",
+   "price": 178.11,
+   "split_factor": 1.0,
+   "pnl": 0.0
+  },
+  {
+   "code": "CSCO",
+   "name": "Cisco",
+   "bought": "2026-11-30",
+   "cost": 98.13,
+   "date": "2026-11-30",
+   "price": 98.13,
+   "split_factor": 1.0,
+   "pnl": 0.0
+  },
+  {
+   "code": "CTAS",
+   "name": "Cintas",
+   "bought": "2026-11-30",
+   "cost": 225.8,
+   "date": "2026-11-30",
+   "price": 225.8,
+   "split_factor": 1.0,
+   "pnl": 0.0
+  },
+  {
+   "code": "DIS",
+   "name": "Walt Disney Company (The)",
+   "bought": "2026-11-30",
+   "cost": 128.59,
+   "date": "2026-11-30",
+   "price": 128.59,
+   "split_factor": 1.0,
+   "pnl": 0.0
+  },
+  {
+   "code": "ECL",
+   "name": "Ecolab",
+   "bought": "2026-11-30",
+   "cost": 309.72,
+   "date": "2026-11-30",
+   "price": 309.72,
+   "split_factor": 1.0,
+   "pnl": 0.0
+  },
+  {
+   "code": "PH",
+   "name": "Parker Hannifin",
+   "bought": "2026-11-30",
+   "cost": 930.88,
+   "date": "2026-11-30",
+   "price": 930.88,
+   "split_factor": 1.0,
+   "pnl": 0.0
+  },
+  {
+   "code": "STX",
+   "name": "Seagate Technology",
+   "bought": "2026-11-30",
+   "cost": 563.59,
+   "date": "2026-11-30",
+   "price": 563.59,
+   "split_factor": 1.0,
+   "pnl": 0.0
+  },
+  {
+   "code": "TKO",
+   "name": "TKO Group Holdings",
+   "bought": "2026-11-30",
+   "cost": 197.64,
+   "date": "2026-11-30",
+   "price": 197.64,
+   "split_factor": 1.0,
+   "pnl": 0.0
+  },
+  {
+   "code": "ZBRA",
+   "name": "Zebra Technologies",
+   "bought": "2026-11-30",
+   "cost": 329.66,
+   "date": "2026-11-30",
+   "price": 329.66,
+   "split_factor": 1.0,
+   "pnl": 0.0
+  }
+ ],
+ "invested_total": 29693.789999999997,
+ "realized": 339.97000000000014,
+ "unrealized": -2393.91,
+ "total_pnl": -2053.9399999999996,
+ "return_on_invested": -0.06917069191908476,
+ "check_summary": {
+  "positions": 89,
+  "no_yf_data": 0,
+  "gap_over_10pct": 0
+ }
+}

@@ -53,7 +53,8 @@ def _data_version():
     """DB 파일들의 수정시각 → 디스크 캐시 키. 재무 재수집·시세 갱신(run_*.py 실행)으로
     screener.db / market_cache.db가 바뀌면 키가 달라져 캐시가 자동 무효화·재계산된다."""
     out = []
-    for p in (DB, str(market_cache.DB)):
+    # engine.py 포함: 지표 계산 규칙이 바뀌면(예: 2026-12-01 원가율 대체 판정) 디스크 캐시의 옛 지표를 쓰지 않도록.
+    for p in (DB, str(market_cache.DB), os.path.join(os.path.dirname(os.path.abspath(__file__)), "engine.py")):
         try:
             out.append(f"{p}:{os.path.getmtime(p)}")
         except OSError:

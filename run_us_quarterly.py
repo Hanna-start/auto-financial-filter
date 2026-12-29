@@ -68,6 +68,9 @@ def fetch_market(tickers, chunk=400, avg_days=TRADING_AVG_DAYS):
     시총(marcap)은 download에 없어 fetch_marcaps로 최종/재무통과 종목만 별도 조회.
     실패 종목은 누락하되 끝에 건수 보고."""
     import time
+    from zoneinfo import ZoneInfo
+    ny_now = datetime.now(ZoneInfo("America/New_York"))
+    # 일반 거래일 16:00 ET 이전 일봉은 미완성. 전체 청크에 같은 기준 시점을 적용한다.
     period = f"{max(2, avg_days // 21 + 2)}mo"        # avg_days 거래일을 덮을 다운로드 기간
     out, price_date, failed = {}, None, []
     n = len(tickers)
@@ -76,6 +79,7 @@ def fetch_market(tickers, chunk=400, avg_days=TRADING_AVG_DAYS):
         df = _download_chunk(part, period)
         if df is None:
             failed.extend(part); continue
+        df = df[df.index.date < ny_now.date()] if ny_now.hour < 16 else df[df.index.date <= ny_now.date()]
         if len(df.index):
             price_date = df.index[-1].strftime("%Y-%m-%d")
         for tk in part:

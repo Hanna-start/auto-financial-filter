@@ -60,7 +60,9 @@ class Criteria:
     #     (EDGAR 이력 완결성이 종목마다 달라, 짧은 이력의 거짓 피크 통과 방지)
 
 
-KR_CRITERIA = Criteria(min_trading=10_000_000_000)                    # 국내: 거래대금 100억원, 원래 기준 그대로
+KR_CRITERIA = Criteria(min_trading=10_000_000_000,                     # 국내: 거래대금 100억원
+                       min_peak_quarters=16)                          #   피크 판정 16분기 이력 요구(2026-12-01 사용자 결정:
+                                                                      #   이력 4~8분기 신규상장사가 '역대 최고'로 자동 통과하던 허점 차단)
 US_CRITERIA = Criteria(min_trading=30_000_000, recent_quarters=20,    # 미국: 거래대금 $30M, 최근 5년
                        require_cogs_improving=False,                  #   원가율 제외
                        allow_neg_equity_if_retained=True,             #   음수자본+이익잉여금>0 허용
@@ -182,7 +184,22 @@ def compute(d):
             return sum(cc) / sum(rr)
         return None
     cr_new = cogs_ratio(last4); cr_old = cogs_ratio(qk[:4])
-    m["cogs_improving"] = (cr_new is not None and cr_old is not None and cr_new <= cr_old)
+    if cr_new is not None and cr_old is not None:
+        m["cogs_improving"] = cr_new <= cr_old
+        m["cost_basis"] = "cogs"
+    else:
+        # 매출원가 계정이 없는 회사(영업수익·영업비용 형식: 플랫폼·게임·금융 등)는 원가율을 계산할 수 없어
+        # 기존에는 자동 탈락했다(2026-12-01 KR 지표 산출사 2,476 중 330). 같은 취지(비용률 개선)를
+        # 영업이익률로 판정한다: 최근 4분기 영업이익률 ≥ 가장 이른 4분기 영업이익률. 둘 다 없으면 탈락 유지.
+        def op_margin(ks):
+            oo = [q[k].get("op") for k in ks]; rr = [q[k].get("revenue") for k in ks]
+            if all(x is not None for x in oo + rr) and sum(rr) > 0:
+                return sum(oo) / sum(rr)
+            return None
+        om_new = op_margin(last4); om_old = op_margin(qk[:4])
+        ok = om_new is not None and om_old is not None
+        m["cogs_improving"] = ok and om_new >= om_old
+        m["cost_basis"] = "opm" if ok else None
     m["ttm_ocf_ok"] = (ttm_ocf is not None and ttm_ocf > 0)
     return m
 
